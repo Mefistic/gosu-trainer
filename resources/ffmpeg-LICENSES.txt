@@ -1,0 +1,13 @@
+The bundled ffmpeg binary (src/ffmpeg-windows.exe, embedded in the
+app) is built from source with only the components gosu-trainer
+needs (audio decode/encode for mp3/ogg/wav/flac/aac, atempo/
+asetrate/aresample filters). It is not the full FFmpeg distribution.
+
+Components and licenses:
+- FFmpeg 7.1.1 (https://ffmpeg.org) — LGPL version 2.1 or later.
+  Full license text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+- LAME 3.100 (https://lame.sourceforge.io) — LGPL version 2.1 or later.
+- libogg 1.3.5 / libvorbis 1.3.7 (https://www.xiph.org) — BSD-style
+  license (see https://www.xiph.org/licenses/).
+
+Static MinGW build for Windows.

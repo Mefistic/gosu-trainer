@@ -1,0 +1,1 @@
+{"name":"gosu trainer","slug":"gosu-trainer","identifier":"com.example.gosutrainer","version":"0.1.0","out":"build","main":"./src","ios":{"minimumSystemVersion":"17.0"},"android":{"minSdk":26}}
